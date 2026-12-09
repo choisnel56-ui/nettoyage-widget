@@ -49,3 +49,7 @@ Les réglages sont enregistrés dans `%APPDATA%\NettoyageWidget\settings.json`.
 ## Technologies
 
 - PowerShell 5.1 + WPF (XAML)
+
+## Licence
+
+Distribué sous licence [MIT](LICENSE) : vous pouvez utiliser, copier, modifier et redistribuer ce code librement, à condition de conserver la mention de copyright et le texte de la licence. Le logiciel est fourni « tel quel », sans garantie.
